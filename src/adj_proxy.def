@@ -1,0 +1,6 @@
+LIBRARY adj
+EXPORTS
+    ?EnableTrackCreateFile@@YAXXZ=adj_orig.?EnableTrackCreateFile@@YAXXZ @1
+    ?GetStatusADJ@@YAHXZ=adj_orig.?GetStatusADJ@@YAHXZ @2
+    ?RegisterDiskFullCallback@@YAXP6AXXZ@Z=adj_orig.?RegisterDiskFullCallback@@YAXP6AXXZ@Z @3
+    ?RegisterWriteLogCallback@@YAXP6AXPB_W@Z@Z=adj_orig.?RegisterWriteLogCallback@@YAXP6AXPB_W@Z@Z @4

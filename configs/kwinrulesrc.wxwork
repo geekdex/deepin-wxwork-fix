@@ -1,0 +1,6 @@
+Description=Deepin-WXWork (Wine) 防闪烁与防抢焦点
+fsplevel=4
+fsplevelrule=2
+wmclass=wxwork\.exe|com\.qq\.weixin\.work\.deepin
+wmclasscomplete=false
+wmclassmatch=3

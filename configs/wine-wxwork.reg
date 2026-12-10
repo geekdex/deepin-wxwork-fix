@@ -1,0 +1,9 @@
+; Deepin-WXWork (Wine) 综合修复注册表配置
+; 修复 KDE Wayland/XWayland 下小窗口（群公告、群图片）疯狂闪烁与卡死桌面
+
+[Software\\Wine\\X11 Driver]
+"ClientSideGraphics"="Y"
+"ClientSideWithRender"="Y"
+"GrabPointer"="N"
+"ShapeLayeredWindows"="Y"
+"UseTakeFocus"="Y"
